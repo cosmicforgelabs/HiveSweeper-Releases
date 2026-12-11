@@ -20,7 +20,7 @@ This repository hosts release downloads only. The source code is not published.
 
 ## Support
 
-Questions, bug reports or feedback: [app@embermont.co.uk](mailto:app@embermont.co.uk)
+Questions, bug reports or feedback: see the [HiveSweeper page on cosmicforgelabs.com](https://cosmicforgelabs.com/hivesweeper).
 
 ---
 
