@@ -18,6 +18,10 @@ HiveSweeper also verifies this hash itself before installing any of its own upda
 
 This repository hosts release downloads only. The source code is not published.
 
+## Support
+
+Questions, bug reports or feedback: [app@embermont.co.uk](mailto:app@embermont.co.uk)
+
 ---
 
 HiveSweeper is proprietary software. © 2026 Embermont Ltd. All rights reserved.
